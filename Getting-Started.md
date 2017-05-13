@@ -26,7 +26,7 @@ $webOption = new \PushPrime\Models\WebOptions();
 $webOption->icon = "https://pushprime.com/assets/websites/default/original.png";
 $webOption->url = "https://pushprime.com";
 
-notification = new \PushPrime\Models\Notification();
+$notification = new \PushPrime\Models\Notification();
 $notification->setTitle("Awesome New Offer!!!");
 $notification->setMessage("Signup now and receive 50% off on your next order");
 $notification->setOptions([$webOption]);
