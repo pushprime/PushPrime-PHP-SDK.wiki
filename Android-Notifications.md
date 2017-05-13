@@ -13,7 +13,7 @@ $androidOption = new \PushPrime\Models\AndroidOptions(
 );
 
 
-notification = new \PushPrime\Models\Notification();
+$notification = new \PushPrime\Models\Notification();
 $notification->setTitle("Awesome New Offer!!!");
 $notification->setMessage("Signup now and receive 50% off on your next order");
 $notification->setOptions([$androidOption]);
